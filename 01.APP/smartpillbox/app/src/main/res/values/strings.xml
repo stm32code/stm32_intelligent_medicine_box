@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">智能药盒</string>
+    <string name="historyButton">历史记录</string>
+    <string name="debugButton">调试</string>
+    <string name="settingButton">紧急联系人</string>
+
+
+    <string-array name="units">
+        <item name="slice">片</item>
+        <item name="bag">包</item>
+        <item name="particle">颗</item>
+    </string-array>
+
+</resources>

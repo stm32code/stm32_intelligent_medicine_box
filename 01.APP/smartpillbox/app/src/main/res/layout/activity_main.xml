@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/toolbar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/shape"
+            android:fitsSystemWindows="true"
+            android:paddingBottom="20dp"
+            app:layout_scrollFlags="exitUntilCollapsed"
+            app:title="@string/app_name"
+            app:toolbarId="@+id/toolbar">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="pin" />
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="10dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ListView
+                android:id="@+id/debugView"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:background="@color/bg"
+                android:clickable="true"
+                android:divider="#00FFFFFF"
+                android:dividerHeight="5dp"
+                android:focusable="true"
+                android:nestedScrollingEnabled="true"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="10dp"
+                app:contentPadding="10dp">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="体温" />
+
+                        <TextView
+                            android:id="@+id/tempText"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="wait" />
+
+                        <TextView android:text="℃" />
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="物体检测" />
+
+                        <TextView
+                            android:id="@+id/itemText"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="wait" />
+
+                        <TextView android:text="" />
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="药量" />
+
+                        <TextView
+                            android:id="@+id/doseText"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="1 片" />
+
+                        <ImageView
+                            android:id="@+id/doseUpdateButton"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@mipmap/update" />
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="定时器1" />
+
+                        <TextView
+                            android:id="@+id/timerText1"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="00:00" />
+
+                        <ImageView
+                            android:id="@+id/timerUpdateButton1"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@mipmap/update" />
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="定时器2" />
+
+                        <TextView
+                            android:id="@+id/timerText2"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="00:00" />
+
+                        <ImageView
+                            android:id="@+id/timerUpdateButton2"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@mipmap/update" />
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center">
+
+                        <TextView android:text="定时器3" />
+
+                        <TextView
+                            android:id="@+id/timerText3"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="00:00" />
+
+                        <ImageView
+                            android:id="@+id/timerUpdateButton3"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@mipmap/update" />
+                    </TableRow>
+                </TableLayout>
+            </androidx.cardview.widget.CardView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="10dp"
+                app:contentPadding="10dp">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center|left">
+
+                        <TextView android:text="药箱开关" />
+
+                        <TextView
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="" />
+
+                        <ImageView
+                            android:id="@+id/boxButton"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginStart="10dp"
+                            android:src="@drawable/power_selector"
+                            android:text="wait" />
+
+
+                    </TableRow>
+
+                    <TableRow
+                        android:layout_margin="5dp"
+                        android:gravity="center|left">
+
+                        <TextView android:text="时间校准" />
+
+                        <TextView
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="" />
+
+                        <ImageView
+                            android:id="@+id/timeButton"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:layout_marginStart="10dp"
+                            android:src="@mipmap/calibration"
+                            android:text="wait" />
+
+
+                    </TableRow>
+
+                </TableLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="10dp"
+                app:contentPadding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:text="实时定位" />
+
+                    <com.baidu.mapapi.map.MapView
+                        android:id="@+id/map"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

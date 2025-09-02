@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp">
+
+    <TableRow android:layout_margin="2dp">
+
+        <TextView android:text="服药时间:" />
+
+        <TextView
+            android:id="@+id/medicineTimeText"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="wait" />
+
+        <TextView android:text="" />
+    </TableRow>
+
+    <TableRow android:layout_margin="2dp">
+
+        <TextView
+            android:text="服药剂量:"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/medicineText"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="wait" />
+
+        <TextView android:text="" />
+    </TableRow>
+</TableLayout>

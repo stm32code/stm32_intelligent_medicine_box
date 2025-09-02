@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TableRow
+        android:layout_margin="10dp"
+        android:gravity="center">
+
+        <TextView
+            android:text="药量:"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/doseText"
+            android:layout_weight="1"
+            android:hint="请输入服药剂量"
+            android:inputType="number"
+            android:text="1" />
+
+        <TextView
+            android:text="单位:"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/unitsSpinner"
+            android:entries="@array/units"
+            android:spinnerMode="dropdown" />
+    </TableRow>
+
+    <TableRow android:layout_margin="10dp">
+
+        <Button
+            android:id="@+id/confirmButton"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="@color/mediumturquoise"
+            android:text="确定" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="@color/dimgrey"
+            android:text="取消" />
+    </TableRow>
+
+</TableLayout>

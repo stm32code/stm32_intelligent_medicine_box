@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp">
+
+    <TableRow android:layout_margin="2dp">
+
+        <TextView android:text="紧急联系人电话:" />
+
+        <EditText
+            android:id="@+id/phoneText"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:hint="输入手机号码"
+            android:inputType="phone"
+            android:maxLength="11"
+            android:textSize="12sp" />
+
+    </TableRow>
+
+    <TableRow android:layout_margin="2dp">
+
+        <Button
+            android:id="@+id/confirmButton"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="@color/mediumturquoise"
+            android:text="确定" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="@color/dimgrey"
+            android:text="取消" />
+    </TableRow>
+</TableLayout>
